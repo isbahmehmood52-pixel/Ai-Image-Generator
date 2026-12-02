@@ -25,8 +25,7 @@ A modern React-based web application that converts user text prompts into AI-gen
 
 ## 🔗 Live / Code
 GitHub Repository:  
-https://github.com/Khizerbashir00/ai-image-generator
-
+https://github.com/isbahmehmood52-pixel
 ## 👤 Author
-Khizar Bashir  
+Isbah Mehmood
 Frontend Developer (React)
